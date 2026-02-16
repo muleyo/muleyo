@@ -17,8 +17,7 @@ Hey there! I'm muleyo, a software developer from Germany, Frankfurt/Main.
 - [WoW AddOn - mUI](https://github.com/muleyo/muleyoUI)
 
 ### Buy me a coffee ☕
-- [Stripe](https://buy.stripe.com/dR63cc6Fgaak3GodQR)
-- [PayPal](https://streamelements.com/muleyo/tip)
+- [Donate](https://pay.muleyo.dev/?donation=true)
 
 ### Hire me 💼
 - [E-Mail](mailto:admin@muleyo.dev)
