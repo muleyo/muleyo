@@ -13,8 +13,8 @@ Hey there! I'm muleyo, a software developer from Germany, Frankfurt/Main.
 - LUA
 
 ### Current projects 🗃️
-- [Twitch Adblock](https://github.com/muleyo/VideoAdBlockForTwitch)
 - [WoW AddOn - mUI](https://github.com/muleyo/muleyoUI)
+- [WoW AddOn - ProcGlows](https://github.com/muleyo/ProcGlows)
 
 ### Buy me a coffee ☕
 - [Donate](https://pay.muleyo.dev/?donation=true)
