@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:7F5AF0,100:2CB67D&text=muleyo&fontColor=FFFFFF&fontSize=72&fontAlignY=36&desc=Software%20developer%20from%20Frankfurt%20am%20Main&descSize=20&descAlignY=58&animation=fadeIn" alt="muleyo" width="100%" />
 
 <a href="https://github.com/muleyo">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2CB67D&center=true&vCenter=true&width=520&lines=Software+developer;World+of+Warcraft+addon+author;Python+%C2%B7+PHP+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+Lua" alt="Typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2CB67D&center=true&vCenter=true&width=700&lines=Software+developer;World+of+Warcraft+addon+author;Python+%C2%B7+PHP+%C2%B7+JavaScript+%C2%B7+TypeScript+%C2%B7+Lua" alt="Typing animation" />
 </a>
 
 <br />
