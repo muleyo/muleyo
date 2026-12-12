@@ -70,7 +70,7 @@ I'm a software developer based in Frankfurt/Main, Germany. Most of my current wo
 <img src="https://github-readme-stats.vercel.app/api?username=muleyo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D&count_private=true" alt="GitHub stats" height="170" />
 <img src="https://streak-stats.demolab.com?user=muleyo&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" height="170" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muleyo&bg_color=0D1117&color=C9D1D9&line=7F5AF0&point=2CB67D&area=true&area_color=7F5AF0&hide_border=true" alt="Contribution graph" width="100%" />
+<img src="https://ghchart.rshah.org/7F5AF0/muleyo" alt="Contribution calendar" width="100%" />
 
 </div>
 
