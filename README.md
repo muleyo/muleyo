@@ -32,7 +32,7 @@ I'm a software developer based in Frankfurt/Main, Germany. Most of my current wo
 </td>
 <td width="40%" valign="top" align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muleyo&layout=compact&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&card_width=320" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muleyo&cache_seconds=43200&layout=compact&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&card_width=320" alt="Top languages" />
 
 </td>
 </tr>
@@ -52,24 +52,24 @@ I'm a software developer based in Frankfurt/Main, Germany. Most of my current wo
 <tr>
 <td width="50%" align="center">
   <a href="https://github.com/muleyo/VideoAdBlockForTwitch">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&repo=VideoAdBlockForTwitch&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="VideoAdBlockForTwitch" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&cache_seconds=43200&repo=VideoAdBlockForTwitch&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="VideoAdBlockForTwitch" />
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://github.com/muleyo/battlenet-linux">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&repo=battlenet-linux&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="battlenet-linux" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&cache_seconds=43200&repo=battlenet-linux&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="battlenet-linux" />
   </a>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center">
   <a href="https://github.com/muleyo/muleyoUI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&repo=muleyoUI&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="muleyoUI" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&cache_seconds=43200&repo=muleyoUI&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="muleyoUI" />
   </a>
 </td>
 <td width="50%" align="center">
   <a href="https://github.com/muleyo/ProcGlows">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&repo=ProcGlows&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="ProcGlows" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=muleyo&cache_seconds=43200&repo=ProcGlows&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D" alt="ProcGlows" />
   </a>
 </td>
 </tr>
@@ -79,7 +79,7 @@ I'm a software developer based in Frankfurt/Main, Germany. Most of my current wo
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=muleyo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D&count_private=true" alt="GitHub stats" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=muleyo&cache_seconds=43200&show_icons=true&hide_border=true&bg_color=0D1117&title_color=7F5AF0&text_color=C9D1D9&icon_color=2CB67D&count_private=true" alt="GitHub stats" height="170" />
 <img src="https://streak-stats.demolab.com?user=muleyo&hide_border=true&background=0D1117&ring=7F5AF0&fire=2CB67D&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E" alt="GitHub streak" height="170" />
 
 <img src="https://ghchart.rshah.org/7F5AF0/muleyo" alt="Contribution calendar" width="100%" />
