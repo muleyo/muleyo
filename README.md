@@ -11,7 +11,7 @@
 [![Website](https://img.shields.io/badge/muleyo.dev-7F5AF0?style=for-the-badge&logo=safari&logoColor=white)](https://muleyo.dev)
 [![Email](https://img.shields.io/badge/Email-admin%40muleyo.dev-2CB67D?style=for-the-badge&logo=gmail&logoColor=white)](mailto:admin@muleyo.dev)
 [![Donate](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://pay.muleyo.dev/?donation=true)
-[![Followers](https://img.shields.io/github/followers/muleyo?style=for-the-badge&logo=github&label=Followers&color=24292F)](https://github.com/muleyo?tab=followers)
+[![GitHub](https://img.shields.io/badge/Follow-%40muleyo-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muleyo)
 
 </div>
 
